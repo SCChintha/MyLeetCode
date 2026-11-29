@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/SCChintha/MyLeetCode/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [0035-search-insert-position](https://github.com/SCChintha/MyLeetCode/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/SCChintha/MyLeetCode/tree/main/0069-sqrtx/) | Easy |
 | [0074-search-a-2d-matrix](https://github.com/SCChintha/MyLeetCode/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0240-search-a-2d-matrix-ii](https://github.com/SCChintha/MyLeetCode/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 | [0268-missing-number](https://github.com/SCChintha/MyLeetCode/tree/master/0268-missing-number) |
@@ -77,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0009-palindrome-number](https://github.com/SCChintha/MyLeetCode/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/SCChintha/MyLeetCode/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/SCChintha/MyLeetCode/tree/main/0066-plus-one/) | Easy |
+| [0069-sqrtx](https://github.com/SCChintha/MyLeetCode/tree/main/0069-sqrtx/) | Easy |
 | [0268-missing-number](https://github.com/SCChintha/MyLeetCode/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/SCChintha/MyLeetCode/tree/main/0326-power-of-three/) | Easy |
 | [0445-add-two-numbers-ii](https://github.com/SCChintha/MyLeetCode/tree/main/0445-add-two-numbers-ii/) | Medium |
@@ -205,4 +207,8 @@ A collection of LeetCode questions to ace the coding interview!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/SCChintha/MyLeetCode/tree/main/0232-implement-queue-using-stacks/) | Easy |
+## Newton's Method
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0069-sqrtx](https://github.com/SCChintha/MyLeetCode/tree/main/0069-sqrtx/) | Easy |
 <!---LeetCode Topics End-->
