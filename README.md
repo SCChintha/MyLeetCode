@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- | ------- |
 | [0001-two-sum](https://github.com/SCChintha/MyLeetCode/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/SCChintha/MyLeetCode/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
+| [0012-integer-to-roman](https://github.com/SCChintha/MyLeetCode/tree/main/0012-integer-to-roman/) | Medium |
 | [0013-roman-to-integer](https://github.com/SCChintha/MyLeetCode/tree/master/0013-roman-to-integer) |
 | [0217-contains-duplicate](https://github.com/SCChintha/MyLeetCode/tree/main/0217-contains-duplicate/) | Easy |
 | [0219-contains-duplicate-ii](https://github.com/SCChintha/MyLeetCode/tree/main/0219-contains-duplicate-ii/) | Easy |
@@ -76,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0002-add-two-numbers](https://github.com/SCChintha/MyLeetCode/tree/main/0002-add-two-numbers/) | Medium |
 | [0007-reverse-integer](https://github.com/SCChintha/MyLeetCode/tree/main/0007-reverse-integer/) | Medium |
 | [0009-palindrome-number](https://github.com/SCChintha/MyLeetCode/tree/master/0009-palindrome-number) |
+| [0012-integer-to-roman](https://github.com/SCChintha/MyLeetCode/tree/main/0012-integer-to-roman/) | Medium |
 | [0013-roman-to-integer](https://github.com/SCChintha/MyLeetCode/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/SCChintha/MyLeetCode/tree/main/0066-plus-one/) | Easy |
 | [0069-sqrtx](https://github.com/SCChintha/MyLeetCode/tree/main/0069-sqrtx/) | Easy |
@@ -107,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0005-longest-palindromic-substring](https://github.com/SCChintha/MyLeetCode/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0006-zigzag-conversion](https://github.com/SCChintha/MyLeetCode/tree/main/0006-zigzag-conversion/) | Medium |
 | [0008-string-to-integer-atoi](https://github.com/SCChintha/MyLeetCode/tree/main/0008-string-to-integer-atoi/) | Medium |
+| [0012-integer-to-roman](https://github.com/SCChintha/MyLeetCode/tree/main/0012-integer-to-roman/) | Medium |
 | [0013-roman-to-integer](https://github.com/SCChintha/MyLeetCode/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/SCChintha/MyLeetCode/tree/master/0014-longest-common-prefix) |
 | [0344-reverse-string](https://github.com/SCChintha/MyLeetCode/tree/main/0344-reverse-string/) | Easy |
