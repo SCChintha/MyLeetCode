@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0066-plus-one](https://github.com/SCChintha/MyLeetCode/tree/main/0066-plus-one/) | Easy |
 | [0074-search-a-2d-matrix](https://github.com/SCChintha/MyLeetCode/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0078-subsets](https://github.com/SCChintha/MyLeetCode/tree/main/0078-subsets/) | Medium |
+| [0088-merge-sorted-array](https://github.com/SCChintha/MyLeetCode/tree/main/0088-merge-sorted-array/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/SCChintha/MyLeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0217-contains-duplicate](https://github.com/SCChintha/MyLeetCode/tree/main/0217-contains-duplicate/) | Easy |
 | [0219-contains-duplicate-ii](https://github.com/SCChintha/MyLeetCode/tree/main/0219-contains-duplicate-ii/) | Easy |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0026-remove-duplicates-from-sorted-array](https://github.com/SCChintha/MyLeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/SCChintha/MyLeetCode/tree/master/0027-remove-element) |
 | [0042-trapping-rain-water](https://github.com/SCChintha/MyLeetCode/tree/master/0042-trapping-rain-water) |
+| [0088-merge-sorted-array](https://github.com/SCChintha/MyLeetCode/tree/main/0088-merge-sorted-array/) | Easy |
 | [0143-reorder-list](https://github.com/SCChintha/MyLeetCode/tree/main/0143-reorder-list/) | Medium |
 | [0344-reverse-string](https://github.com/SCChintha/MyLeetCode/tree/main/0344-reverse-string/) | Easy |
 | [0392-is-subsequence](https://github.com/SCChintha/MyLeetCode/tree/main/0392-is-subsequence/) | Easy |
@@ -100,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0015-3sum](https://github.com/SCChintha/MyLeetCode/tree/main/0015-3sum/) | Medium |
+| [0088-merge-sorted-array](https://github.com/SCChintha/MyLeetCode/tree/main/0088-merge-sorted-array/) | Easy |
 | [0217-contains-duplicate](https://github.com/SCChintha/MyLeetCode/tree/main/0217-contains-duplicate/) | Easy |
 | [0268-missing-number](https://github.com/SCChintha/MyLeetCode/tree/master/0268-missing-number) |
 ## String
