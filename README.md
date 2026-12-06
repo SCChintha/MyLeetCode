@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0009-palindrome-number](https://github.com/SCChintha/MyLeetCode/tree/master/0009-palindrome-number) |
 | [0012-integer-to-roman](https://github.com/SCChintha/MyLeetCode/tree/main/0012-integer-to-roman/) | Medium |
 | [0013-roman-to-integer](https://github.com/SCChintha/MyLeetCode/tree/master/0013-roman-to-integer) |
+| [0029-divide-two-integers](https://github.com/SCChintha/MyLeetCode/tree/main/0029-divide-two-integers/) | Medium |
 | [0066-plus-one](https://github.com/SCChintha/MyLeetCode/tree/main/0066-plus-one/) | Easy |
 | [0069-sqrtx](https://github.com/SCChintha/MyLeetCode/tree/main/0069-sqrtx/) | Easy |
 | [0268-missing-number](https://github.com/SCChintha/MyLeetCode/tree/master/0268-missing-number) |
@@ -92,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0029-divide-two-integers](https://github.com/SCChintha/MyLeetCode/tree/main/0029-divide-two-integers/) | Medium |
 | [0078-subsets](https://github.com/SCChintha/MyLeetCode/tree/main/0078-subsets/) | Medium |
 | [0191-number-of-1-bits](https://github.com/SCChintha/MyLeetCode/tree/main/0191-number-of-1-bits/) | Easy |
 | [0268-missing-number](https://github.com/SCChintha/MyLeetCode/tree/master/0268-missing-number) |
