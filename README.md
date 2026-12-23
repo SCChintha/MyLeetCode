@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0078-subsets](https://github.com/SCChintha/MyLeetCode/tree/main/0078-subsets/) | Medium |
 | [0088-merge-sorted-array](https://github.com/SCChintha/MyLeetCode/tree/main/0088-merge-sorted-array/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/SCChintha/MyLeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0136-single-number](https://github.com/SCChintha/MyLeetCode/tree/main/0136-single-number/) | Easy |
 | [0217-contains-duplicate](https://github.com/SCChintha/MyLeetCode/tree/main/0217-contains-duplicate/) | Easy |
 | [0219-contains-duplicate-ii](https://github.com/SCChintha/MyLeetCode/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0240-search-a-2d-matrix-ii](https://github.com/SCChintha/MyLeetCode/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
@@ -95,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- | ------- |
 | [0029-divide-two-integers](https://github.com/SCChintha/MyLeetCode/tree/main/0029-divide-two-integers/) | Medium |
 | [0078-subsets](https://github.com/SCChintha/MyLeetCode/tree/main/0078-subsets/) | Medium |
+| [0136-single-number](https://github.com/SCChintha/MyLeetCode/tree/main/0136-single-number/) | Easy |
 | [0191-number-of-1-bits](https://github.com/SCChintha/MyLeetCode/tree/main/0191-number-of-1-bits/) | Easy |
 | [0268-missing-number](https://github.com/SCChintha/MyLeetCode/tree/master/0268-missing-number) |
 | [0338-counting-bits](https://github.com/SCChintha/MyLeetCode/tree/main/0338-counting-bits/) | Easy |
