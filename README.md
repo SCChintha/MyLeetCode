@@ -225,4 +225,8 @@ A collection of LeetCode questions to ace the coding interview!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0069-sqrtx](https://github.com/SCChintha/MyLeetCode/tree/main/0069-sqrtx/) | Easy |
+## Database
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0619-biggest-single-number](https://github.com/SCChintha/MyLeetCode/tree/main/0619-biggest-single-number/) | Easy |
 <!---LeetCode Topics End-->
