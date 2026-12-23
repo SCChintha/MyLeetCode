@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0217-contains-duplicate](https://github.com/SCChintha/MyLeetCode/tree/main/0217-contains-duplicate/) | Easy |
 | [0219-contains-duplicate-ii](https://github.com/SCChintha/MyLeetCode/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0240-search-a-2d-matrix-ii](https://github.com/SCChintha/MyLeetCode/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
+| [0260-single-number-iii](https://github.com/SCChintha/MyLeetCode/tree/main/0260-single-number-iii/) | Medium |
 | [0268-missing-number](https://github.com/SCChintha/MyLeetCode/tree/master/0268-missing-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/SCChintha/MyLeetCode/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [1512-number-of-good-pairs](https://github.com/SCChintha/MyLeetCode/tree/master/1512-number-of-good-pairs) |
@@ -100,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0136-single-number](https://github.com/SCChintha/MyLeetCode/tree/main/0136-single-number/) | Easy |
 | [0137-single-number-ii](https://github.com/SCChintha/MyLeetCode/tree/main/0137-single-number-ii/) | Medium |
 | [0191-number-of-1-bits](https://github.com/SCChintha/MyLeetCode/tree/main/0191-number-of-1-bits/) | Easy |
+| [0260-single-number-iii](https://github.com/SCChintha/MyLeetCode/tree/main/0260-single-number-iii/) | Medium |
 | [0268-missing-number](https://github.com/SCChintha/MyLeetCode/tree/master/0268-missing-number) |
 | [0338-counting-bits](https://github.com/SCChintha/MyLeetCode/tree/main/0338-counting-bits/) | Easy |
 | [0461-hamming-distance](https://github.com/SCChintha/MyLeetCode/tree/main/0461-hamming-distance/) | Easy |
